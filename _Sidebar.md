@@ -2,5 +2,5 @@
 * [Scenes](Scenes)
   * [Welcome](Welcome-scene)
   * [Terms of Service](Terms-of-service-scene)
-  * [New Wallet](New-Wallet)
-  * [Restore Wallet](Restore-Wallet)
+  * [New Wallet](New-Wallet-scene)
+  * [Restore Wallet](%5BScene%5D-Restore-Wallet)
