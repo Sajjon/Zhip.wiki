@@ -1,4 +1,3 @@
-## Analytics disclaimer
 The app tracks analytics data in order to improve the experience. 
 
 ### Requirements:
