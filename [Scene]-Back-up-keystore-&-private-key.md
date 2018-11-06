@@ -5,7 +5,9 @@ Possiblity to back up either keystore, public key or both
 - Ability to show the obscured sensitive data
 - Easy way to copy private key to clipboard
 - Easy way to copy keystore to clipboard
-- 
+- Disclaimer text telling the user that they're responsible for securely backing upp the keystore/private key.
+- Checkmark with copy "Keystore/private key is backed up"
+- The CTA-button should be disabled if the user has not met the requirements listed above
 
 ### Design:
 
