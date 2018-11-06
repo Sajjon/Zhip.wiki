@@ -9,6 +9,7 @@ The user can send Zillings.
 - Input field for gas limit
 - Show transaction ID
 - Ability to check transaction info
+- Ability to scan QR-code
 
 ### Design:
 
