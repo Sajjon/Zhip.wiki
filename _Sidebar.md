@@ -4,7 +4,7 @@
   * [Terms of service](%5BScene%5D-Terms-of-service)
   * [Analytics disclaimer](%5BScene%5D-Analytics-disclaimer)
   * [ERC-20 warning](%5BScene%5D-ERC-20-warning)
-  * [Wallet setup](%5BScene%5D-Wallet-setup)
+  * [Choose wallet](%5BScene%5D-Choose-wallet)
     * [Create new wallet](%5BScene%5D-Create-new-wallet)
       * [Set encryption passphrase](%5BScene%5D-Set-encryption-passphrase)
       * [Back up keystore & private key](%5BScene%5D-Back-up-keystore-&-private-key)
