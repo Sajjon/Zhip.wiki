@@ -12,3 +12,9 @@
       * [Restore with keystore](%5BScene%5D-Restore-with-keystore)
       * [Restore with private key](%5BScene%5D-Restore-with-private-key)
     * [Set PIN](%5BScene%5D-Set-PIN)
+  * [Send](%5BScene%5D-Send)
+    * [Payment confirmation](%5BScene%5D-Payment-confirmation)
+  * [Receive](/%5BScene%5D-Receive]
+  * [Settings](%5BScene%5D-Settings)
+    * [Report issue](%5BScene%5D-Report-issue)
+    * [Remove wallet](/%5BScene%5D-Remove-wallet)
