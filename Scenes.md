@@ -4,13 +4,17 @@ Here we list all the different scenes in the app.
 ## Welcome
 The welcome scene shows up after installing the app. Shows up only ones. 
 
-The purpose is to welcome the user to the app.
+### Requirements:
+- Show a visually pleasing welcome message & image
 
 Mockup: 
 
 
 ## Terms of Service
 Terms of service text
+
+### Requirements
+- The user needs to accept the terms of service in order to proceed.
 
 Mockup:
 
