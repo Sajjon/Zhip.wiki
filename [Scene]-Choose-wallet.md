@@ -2,6 +2,7 @@ A scene showing two choices - [Create new wallet](https://github.com/OpenZesame/
 
 ### Requirements:
 - Clear call to action
+- Information text about what each option entails
 
 ### Design:
 
