@@ -17,4 +17,5 @@
   * [Receive](%5BScene%5D-Receive)
   * [Settings](%5BScene%5D-Settings)
     * [Report issue](%5BScene%5D-Report-issue)
+    * [Acknowledgements](%5BScene%5D-Acknowledgements)
     * [Remove wallet](%5BScene%5D-Remove-wallet)
