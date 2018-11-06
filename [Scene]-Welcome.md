@@ -1,4 +1,3 @@
-## Welcome
 The welcome scene shows up after installing the app. Shows up only ones. 
 
 ### Requirements:
