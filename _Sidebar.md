@@ -1,4 +1,5 @@
 * [Home](Home)
 * [Scenes](Scenes)
+  * [Welcome](Scene---Welcome) 
   * [New Wallet](New-Wallet)
   * [Restore Wallet](Restore-Wallet)
