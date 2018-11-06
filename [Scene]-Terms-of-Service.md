@@ -1,4 +1,3 @@
-## Terms of Service
 Terms of service text
 
 ### Requirements
