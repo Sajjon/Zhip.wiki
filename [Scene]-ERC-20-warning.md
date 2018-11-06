@@ -1,4 +1,3 @@
-## ERC-20 Warning
 The wallet does not support ERC-20 tokens. 
 
 ### Requirements:
