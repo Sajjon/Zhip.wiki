@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Scenes](Scenes)
-  * [Welcome](Scene---Welcome) 
+  * [Welcome](Welcome-scene)
+  * [Terms of Service](Terms-of-service-scene)
   * [New Wallet](New-Wallet)
   * [Restore Wallet](Restore-Wallet)
