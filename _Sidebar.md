@@ -1,4 +1,4 @@
-* [Home](/wiki)
-* [Scenes Overview](/wiki/Scenes)
-  * [New Wallet](/wiki/New-Wallet)
-  * [Restore Wallet](/wiki/Restore-Wallet)
+* [Home](Home)
+* [Scenes Overview](Scenes)
+  * [New Wallet](New Wallet)
+  * [Restore Wallet](Restore Wallet)
