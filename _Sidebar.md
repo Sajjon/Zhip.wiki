@@ -6,7 +6,7 @@
   * [ERC-20 warning](%5BScene%5D-ERC-20-warning)
   * [Wallet setup](%5BScene%5D-Wallet-setup)
     * [Create new wallet](%5BScene%5D-Create-new-wallet)
-      * [Set encryption passphrase](/%5BScene%5D-Create-encryption-passphrase)
+      * [Set encryption passphrase](%5BScene%5D-Create-encryption-passphrase)
       * [Back up keystore & private key](%5BScene%5D-Back-up-keystore-&-private-key)
     * [Restore existing wallet](%5BScene%5D-Restore-existing-wallet)
       * [Restore with keystore](%5BScene%5D-Restore-with-keystore)
