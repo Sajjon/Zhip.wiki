@@ -1,0 +1,3 @@
+Community input is important for us. Below you can find all the relevant links through which you can access all the open source material. 
+
+Dropbox public folder: https://www.dropbox.com/sh/5lbmuai1qep4lyr/AACUO91VJJQhJRZVmF7s4AYga?dl=0
