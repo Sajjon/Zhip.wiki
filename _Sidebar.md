@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Community](Community)
 * [Design](Design)
   * [Scenes](Scenes)
     * [Welcome](%5BScene%5D-Welcome)
