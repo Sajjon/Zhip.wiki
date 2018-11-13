@@ -2,7 +2,7 @@ The passphrase will be used to encrypt the private key.
 
 ### Requirements:
 - Urge the user to use 1password or other software to generate a secure encryption passphrase
-- Clear information about how encryption passphrase is used later on (e.g. when sending zils)
+- Clear information about how encryption passphrase is used later on (e.g. when sending zils or exporting keystore)
 - Minimum length of the passphrase is **8 characters**
 - Disclaimer text telling the user that they're responsible for securely backing upp the encryption passphrase.
 - Checkmark with copy "Passphrase is backed up"
